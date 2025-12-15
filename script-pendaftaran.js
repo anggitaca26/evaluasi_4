@@ -1,4 +1,4 @@
-const scriptURL = "https://script.google.com/macros/s/AKfycbyM6q_pbXx6eqY5wXgEajKyvptg85XsrKTYOVT77c4Tq84FjiUjlNlNSqbWTixCjAcU4Q/exec";
+const scriptURL = "https://script.google.com/macros/s/AKfycbxjPdsZEwPgKdzJY6Kcubsv_n8pNDdQ1A-IMLG2dzanEMh5ZPRdct2E_h2pcwnVQKDw0w/exec";
 
 document.getElementById("formPendaftaran").addEventListener("submit", function (e) {
   e.preventDefault();
